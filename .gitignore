@@ -1,0 +1,6 @@
+local.settings.json
+.venv/
+bin/
+obj/
+__pycache__/
+

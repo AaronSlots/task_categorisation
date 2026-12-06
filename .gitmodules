@@ -1,0 +1,16 @@
+[submodule "api"]
+	path = api
+	url = https://github.com/AaronSlots/task_categorisation_api.git
+	branch = main
+[submodule "database"]
+	path = database
+	url = https://github.com/AaronSlots/task_categorisation_database.git
+	branch = main
+[submodule "infrastructure"]
+	path = infrastructure
+	url = https://github.com/AaronSlots/task_categorisation_infrastructure.git
+	branch = main
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/AaronSlots/task_categorisation_frontend.git
+	branch = main
